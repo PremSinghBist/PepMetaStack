@@ -1,0 +1,19 @@
+# Core numerical and regression environment
+# Versions recorded from the experimental abp environment.
+# Python: 3.10.19
+#
+# GPU-based PLM feature extraction requires a separate compatible
+# PyTorch/Transformers installation; see docs/REPRODUCIBILITY.md.
+
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.8
+seaborn==0.13.2
+tqdm==4.67.1
+xgboost==3.2.0
+modlamp==4.3.2
+biopython==1.87
+qmap-benchmark==0.1.1
