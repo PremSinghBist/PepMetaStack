@@ -552,6 +552,8 @@ def RAAC(file,out):
     print("RRI_A,RRI_C,RRI_D,RRI_E,RRI_F,RRI_G,RRI_H,RRI_I,RRI_K,RRI_L,RRI_M,RRI_N,RRI_P,RRI_Q,RRI_R,RRI_S,RRI_T,RRI_V,RRI_W,RRI_Y,")
     for q in range(0,len(df1)):
         while i < len(std):
+            count = 0
+            x = 0
             cc = []
             for j in df1[0][q]:
                 if j == std[i]:

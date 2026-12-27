@@ -1,0 +1,3 @@
+[submodule "external/QMAP"]
+	path = external/QMAP
+	url = https://github.com/anthol42/QMAP.git
